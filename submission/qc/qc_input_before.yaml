@@ -1,0 +1,20 @@
+# QC lượt 1 (before) — nhóm g01. Số liệu từ qc/review_log.csv (36 dòng, status=confirmed) và work/before/*.csv.
+# Mỗi tầng có mẫu số riêng, KHÔNG cộng dồn.
+#
+# A_state_frames   : 3 clip x 480 frame. Lỗi = frame có thuộc tính state sai (eye/mouth/head/gaze/review_reason/can_review):
+#                    c1 140–147 can_review thiếu (8 f) + c2 376–399 gaze unknown không lý do (24 f) = 32.
+#                    (Lỗi thuộc tính event theo frame được tính ở tầng B; driver_id sai của c2 ghi ở phần notes / A8.)
+# A_landmark_points: 12 ảnh x 50 điểm = 600 điểm mong đợi. Lỗi = điểm không gắn được với face (skeleton group_id=0:
+#                    c1 f24 50 + f143 50 + f292 42 + c1r 50 + c2r 50 = 242) + điểm thiếu (c1 f292 moitrong 8) = 250.
+#                    Chưa có gold nên chưa chấm lệch vị trí. Systemic: người gán c1 không Group ở cả 4 ảnh.
+# B_events         : 7 event đã xét = 6 event trong events.csv + 1 event bị sót (c1 eyes_closed 468–479 partial).
+#                    Sai 6: c1 eyes_closed 18–32 và 278–292 (thiếu end+1), c1 yawn 331–350 (29 f < 30, không phải event),
+#                    c2 phone 20–30 và 267–295 (gaze không phải phone / 29 f), c1 sót partial 468–479.
+#                    Chỉ c3 yawn 282–311 đúng. Systemic: c1 để event unknown mặc định cả clip.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 32}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 250, systemic: true}
+  - {name: B_events, sample_n: 7, confirmed_errors: 6, critical_unresolved: 0, systemic: true}
+permission_ok: true
+reference_ok: false       # lượt before: chưa đo đồng thuận và chưa phân xử bất đồng với bản gán độc lập c1 (-r2)
+review_complete: true     # đã xem đủ 31 flag + 5 lỗi phát hiện thủ công
