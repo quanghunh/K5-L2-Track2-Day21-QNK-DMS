@@ -1,4 +1,4 @@
-# Day 21 · DMS — bài nộp nhóm g01
+# Day 21 · DMS — bài nộp nhóm DNK(g01)
 
 ## Phiên bản
 

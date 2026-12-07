@@ -1,4 +1,4 @@
-# Báo cáo Day 21 · DMS — nhóm g01
+# Báo cáo Day 21 · DMS — nhóm DNK(g01)
 
 ## 1. Phạm vi
 
