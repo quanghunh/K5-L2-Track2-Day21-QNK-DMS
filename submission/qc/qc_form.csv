@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g01-c1,,,,,,,68483fe04394
-A,A2,g01-c1,,,,,,,68483fe04394
-A,A3,g01-c1,,,,,,,68483fe04394
-A,A4,g01-c1,,,,,,,68483fe04394
-A,A5,g01-c1,,,,,,,68483fe04394
-A,A6,g01-c1,,,,,,,68483fe04394
-A,A7,g01-c1,,,,,,,68483fe04394
-A,A8,g01-c1,,,,,,,68483fe04394
-B,B1,g01-c1,,,,,,,68483fe04394
-B,B2,g01-c1,,,,,,,68483fe04394
-B,B3,g01-c1,,,,,,,68483fe04394
-B,B4,g01-c1,,,,,,,68483fe04394
-B,B5,g01-c1,,,,,,,68483fe04394
-B,B6,g01-c1,,,,,,,68483fe04394
-B,B7,g01-c1,,,,,,,68483fe04394
-A,A6,g01-c1r,,,,,,,68483fe04394
-A,A7,g01-c1r,,,,,,,68483fe04394
-A,A8,g01-c1r,,,,,,,68483fe04394
-A,A1,g01-c2,,,,,,,68483fe04394
-A,A2,g01-c2,,,,,,,68483fe04394
-A,A3,g01-c2,,,,,,,68483fe04394
-A,A4,g01-c2,,,,,,,68483fe04394
-A,A5,g01-c2,,,,,,,68483fe04394
-A,A6,g01-c2,,,,,,,68483fe04394
-A,A7,g01-c2,,,,,,,68483fe04394
-A,A8,g01-c2,,,,,,,68483fe04394
-B,B1,g01-c2,,,,,,,68483fe04394
-B,B2,g01-c2,,,,,,,68483fe04394
-B,B3,g01-c2,,,,,,,68483fe04394
-B,B4,g01-c2,,,,,,,68483fe04394
-B,B5,g01-c2,,,,,,,68483fe04394
-B,B6,g01-c2,,,,,,,68483fe04394
-B,B7,g01-c2,,,,,,,68483fe04394
-A,A6,g01-c2r,,,,,,,68483fe04394
-A,A7,g01-c2r,,,,,,,68483fe04394
-A,A8,g01-c2r,,,,,,,68483fe04394
-A,A1,g01-c3,,,,,,,68483fe04394
-A,A2,g01-c3,,,,,,,68483fe04394
-A,A3,g01-c3,,,,,,,68483fe04394
-A,A4,g01-c3,,,,,,,68483fe04394
-A,A5,g01-c3,,,,,,,68483fe04394
-A,A6,g01-c3,,,,,,,68483fe04394
-A,A7,g01-c3,,,,,,,68483fe04394
-A,A8,g01-c3,,,,,,,68483fe04394
-B,B1,g01-c3,,,,,,,68483fe04394
-B,B2,g01-c3,,,,,,,68483fe04394
-B,B3,g01-c3,,,,,,,68483fe04394
-B,B4,g01-c3,,,,,,,68483fe04394
-B,B5,g01-c3,,,,,,,68483fe04394
-B,B6,g01-c3,,,,,,,68483fe04394
-B,B7,g01-c3,,,,,,,68483fe04394
-A,A6,g01-c3r,,,,,,,68483fe04394
-A,A7,g01-c3r,,,,,,,68483fe04394
-A,A8,g01-c3r,,,,,,,68483fe04394
+A,A1,g01-c1,full 480 f,pass,,states.csv after: mọi giá trị trong enum v1.1; normalize issues=0,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A2,g01-c1,full 480 f + phân xử -r2,fail,ADJ_EYE_BOUNDARY-g01-c1,frame 16 mắt khép một phần nhưng ghi open (bản -r2 ghi half đúng); 1/480 frame,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A3,g01-c1,,n/a,,"clip fatigue, không có kính/khẩu trang",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A4,g01-c1,,pass,,modality synthetic_rgb ghi đúng trong clips.csv,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A5,g01-c1,,pass,REVIEW_FLAG-f574f1bdfe,140–147 asymmetric + can_review; 468–479 partial_event + can_review,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c1,3 ảnh,pass,BAD_GROUP-2557fb768f;BAD_GROUP-b918e0310d;BAD_GROUP-2a90075681,"3 ảnh: 1 face + 7 cụm cùng group, 50 ID, face_uid g01-c1-drv (f292 đã bổ sung moitrong)",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c1,"3 ảnh, 150 điểm",pass,ADJ_LANDMARK_CONVENTION-g01-c1,"so -r2: NME 0,0146; 40/150 điểm >5 px do khác quy ước, đã phân xử giữ bản after",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c1,,pass,,driver_id drv-g01; CC0-synthetic perm-synth-0001,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B1,g01-c1,,pass,,4 event đều trong 0..479,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B2,g01-c1,,pass,EVENT_DURATION-75583b7421;EVENT_DURATION-f9bb4d4d8b;EVENT_DURATION-a7663f6173,eyes_closed 18–33 và 278–293 = 16 f; ngáp 331–359 = 29 f không bật event,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B3,g01-c1,,pass,EVENT_STATE_CONFLICT-d7c6fa3df7;EVENT_STATE_CONFLICT-840343ed31,"so -r2: 2 event eyes_closed tIoU 1,0, sai biên 0 frame",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B4,g01-c1,,pass,ADJ_C1_ACCEPT_AFTER-g01-c1,-r2 có thêm 193–195 (3 f) và yawn 331–360: phân xử là sai của -r2; after không sót/thừa,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B5,g01-c1,,pass,,không có event cùng loại chồng nhau; đã Save và export task 48,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B6,g01-c1,,pass,AFTER_PENDING-g01-c1,468–479 partial -> pending; 140 eye unknown có lý do,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B7,g01-c1,,pass,,"events.csv khớp export task 48, guideline dms-lab-v1.1",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c1r,,pass,BAD_GROUP-77b83def2d,"đủ 7 cụm + face cùng group, face_uid g01-c1r-drv",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c1r,,n/a,,ảnh LaPa không có bản gán thứ hai; nhãn gốc LaPa không dùng,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c1r,,pass,,"đúng mặt theo tâm README; LaPa chỉ dùng dạy học, không đưa ảnh vào bài nộp",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A1,g01-c2,full 480 f,fail,UNKNOWN_NO_REASON-e47565d781,376–399 gaze=road nhưng đồng tử nhìn xuống (24 f); còn lại hợp lệ,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A2,g01-c2,,pass,,ngưỡng mắt không có chỗ lệch được flag/phát hiện,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A3,g01-c2,,n/a,,"clip distraction, không có kính/khẩu trang",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A4,g01-c2,,pass,,"ghi simulated_gray, không gọi là NIR",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A5,g01-c2,,pass,,118–125 missing_frame + can_review,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c2,,pass,MANUAL_EXPORT_HEADER-g01-c2,3 ảnh đủ cụm/group; face_uid sửa thành g01-c2-drv,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c2,,n/a,,không có bản gán thứ hai cho c2,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c2,,pass,MANUAL_DRIVER_ID-g01-c2,driver_id sửa thành drv-g01; CC0-synthetic,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B1,g01-c2,,pass,,không còn event nào trong c2,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B2,g01-c2,,pass,EVENT_DURATION-7ea191f521;EVENT_DURATION-356c578ac4,phone 267–295 = 29 f -> không bật; 20–30 gaze road -> không bật,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B3,g01-c2,,n/a,,không có event để đo biên,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B4,g01-c2,,pass,EVENT_STATE_CONFLICT-ad26acd7d0,đã bỏ 2 event thừa; không có đoạn phone ≥ 30 f,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B5,g01-c2,,pass,,không chồng event,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B6,g01-c2,,pass,,118–125 event unknown + missing_frame,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B7,g01-c2,,pass,MANUAL_EXPORT_HEADER-g01-c2,"export job 79 được gắn lại header task 84 (chỉ định danh, không sửa nhãn)",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c2r,,pass,BAD_GROUP-03f1aa999b,"7 cụm + face cùng group, face_uid g01-c2r-drv",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c2r,,n/a,,ảnh LaPa không có bản gán thứ hai,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c2r,,pass,,đúng mặt theo tâm README; giấy phép LaPa dạy học,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A1,g01-c3,full 480 f,pass,,"enum hợp lệ, 0 flag lượt before và after",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A2,g01-c3,,pass,,"nhắm 15–29 = 15 f giữ state closed, event false",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A3,g01-c3,,pass,,"khẩu trang 70–99, 349–381; kính râm 217–246; tay 164–177 -> occluded + occlusion, không đoán",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A4,g01-c3,,pass,,synthetic_rgb,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A5,g01-c3,,pass,,occlusion và blur 127–135 đều tick can_review,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c3,,pass,,"3 ảnh: đủ cụm, group, face_uid g01-c3-drv; điểm bị che để outside + visibility_reason",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c3,,n/a,,không có bản gán thứ hai cho c3,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c3,,pass,,drv-g01; CC0-synthetic,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B1,g01-c3,,pass,,yawn 282–311 trong clip,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B2,g01-c3,,pass,,yawn 30 f = ngưỡng 1 s,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B3,g01-c3,,pass,,"true ở 282, false ở 312 (end+1), khớp state mouth",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B4,g01-c3,,pass,,không có đoạn nhắm ≥16 f hay phone ≥30 f bị sót,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B5,g01-c3,,pass,,không chồng event,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B6,g01-c3,,pass,,"event unknown trong đoạn che (70–99, 164–177, 217–246, 349–381) có lý do; không nối event qua đoạn che",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+B,B7,g01-c3,,pass,,export task 51/52,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A6,g01-c3r,,pass,,"đủ cụm, group, face_uid g01-c3r-drv",Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A7,g01-c3r,,n/a,,ảnh LaPa không có bản gán thứ hai,Huỳnh Nhật Quang,2026-12-07,68483fe04394
+A,A8,g01-c3r,,pass,,đúng mặt theo tâm README; giấy phép LaPa dạy học,Huỳnh Nhật Quang,2026-12-07,68483fe04394

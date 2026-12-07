@@ -1,0 +1,364 @@
+{
+  "reference": "work/before",
+  "prediction": "work/after",
+  "intersect": false,
+  "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
+  "states": {
+    "fields": {
+      "eye_left": {
+        "n": 1432,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 74,
+          "half->half": 42,
+          "occluded->occluded": 44,
+          "open->open": 1272
+        }
+      },
+      "eye_right": {
+        "n": 1432,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 66,
+          "half->half": 42,
+          "occluded->occluded": 30,
+          "open->open": 1294
+        }
+      },
+      "eye": {
+        "n": 1424,
+        "excluded_ref_unknown": 16,
+        "unknown_agreement": 16,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "occluded": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 66,
+          "half->half": 42,
+          "occluded->occluded": 44,
+          "open->open": 1272
+        }
+      },
+      "mouth": {
+        "n": 1432,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "occluded": 1.0,
+          "talk": 1.0,
+          "yawn": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "occluded": 1.0,
+          "talk": 1.0,
+          "yawn": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 1271,
+          "occluded->occluded": 63,
+          "talk->talk": 39,
+          "yawn->yawn": 59
+        }
+      },
+      "head": {
+        "n": 1432,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "down": 1.0,
+          "front": 1.0,
+          "right": 1.0
+        },
+        "per_class_recall": {
+          "down": 1.0,
+          "front": 1.0,
+          "right": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "down->down": 78,
+          "front->front": 1317,
+          "right->right": 37
+        }
+      },
+      "gaze": {
+        "n": 1408,
+        "excluded_ref_unknown": 32,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "mirror": 1.0,
+          "other": 1.0,
+          "phone": 1.0,
+          "road": 1.0
+        },
+        "per_class_recall": {
+          "mirror": 1.0,
+          "other": 1.0,
+          "phone": 1.0,
+          "road": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "mirror->mirror": 37,
+          "other->other": 25,
+          "phone->phone": 29,
+          "road->road": 1317
+        }
+      },
+      "yawn_event": {
+        "n": 918,
+        "excluded_ref_unknown": 522,
+        "unknown_agreement": 71,
+        "agreement": 0.9782135076252724,
+        "macro_f1": 0.8693052391799544,
+        "per_class_f1": {
+          "false": 0.9886104783599089,
+          "true": 0.7499999999999999
+        },
+        "per_class_recall": {
+          "false": 1.0,
+          "true": 0.6
+        },
+        "cohen_kappa": 0.7393526405451453,
+        "confusion": {
+          "false->false": 868,
+          "true->false": 20,
+          "true->true": 30
+        }
+      },
+      "eyes_closed_event": {
+        "n": 940,
+        "excluded_ref_unknown": 500,
+        "unknown_agreement": 53,
+        "agreement": 0.997872340425532,
+        "macro_f1": 0.983320912736435,
+        "per_class_f1": {
+          "false": 0.9988998899889989,
+          "true": 0.967741935483871
+        },
+        "per_class_recall": {
+          "false": 0.9978021978021978,
+          "true": 1.0
+        },
+        "cohen_kappa": 0.9666430092264026,
+        "confusion": {
+          "false->false": 908,
+          "false->true": 2,
+          "true->true": 30
+        }
+      },
+      "phone_event": {
+        "n": 952,
+        "excluded_ref_unknown": 488,
+        "unknown_agreement": 8,
+        "agreement": 0.957983193277311,
+        "macro_f1": 0.4892703862660944,
+        "per_class_f1": {
+          "false": 0.9785407725321889,
+          "true": 0.0
+        },
+        "per_class_recall": {
+          "false": 1.0,
+          "true": 0.0
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "false->false": 912,
+          "true->false": 40
+        }
+      }
+    },
+    "frames": 1440,
+    "frames_any_error": 544,
+    "frame_error_rate": 0.37777777777777777
+  },
+  "events": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "boundary_violations": 0,
+    "event_error_rate": 0.5,
+    "n_units": 6,
+    "pairs": [
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          18,
+          32
+        ],
+        "pred": [
+          18,
+          33
+        ],
+        "tiou": 0.9375,
+        "tiou_frac": "15/16",
+        "start_err": 0,
+        "end_err": 1,
+        "boundary_ok": true
+      },
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          278,
+          292
+        ],
+        "pred": [
+          278,
+          293
+        ],
+        "tiou": 0.9375,
+        "tiou_frac": "15/16",
+        "start_err": 0,
+        "end_err": 1,
+        "boundary_ok": true
+      },
+      {
+        "clip_id": "g01-c3",
+        "event": "yawn",
+        "ref": [
+          282,
+          311
+        ],
+        "pred": [
+          282,
+          311
+        ],
+        "tiou": 1.0,
+        "tiou_frac": "1/1",
+        "start_err": 0,
+        "end_err": 0,
+        "boundary_ok": true
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "clip_id": "g01-c1",
+        "event": "yawn",
+        "ref": [
+          331,
+          350
+        ]
+      },
+      {
+        "clip_id": "g01-c2",
+        "event": "phone",
+        "ref": [
+          20,
+          30
+        ]
+      },
+      {
+        "clip_id": "g01-c2",
+        "event": "phone",
+        "ref": [
+          267,
+          295
+        ]
+      }
+    ],
+    "excluded": {
+      "ref_pending": 0,
+      "pred_pending": 1
+    },
+    "tiou_threshold": 0.5,
+    "tolerance_frames": 3,
+    "excluded_endpoints": 0
+  },
+  "landmarks": {
+    "faces_ref": 12,
+    "faces_pred_matched": 12,
+    "points_expected": 592,
+    "missing": 0,
+    "status_errors": 5,
+    "evaluable_coords": 530,
+    "within_tolerance": 530,
+    "coord_errors": 0,
+    "point_errors": 5,
+    "point_error_rate": 0.008445945945945946,
+    "nme": 0.0,
+    "nme_n": 530,
+    "status_confusion": {
+      "occluded->occluded": 2,
+      "occluded->outside": 5,
+      "outside->outside": 57,
+      "visible->visible": 528
+    },
+    "tolerance_px": {
+      "visible": 5,
+      "occluded": 20
+    },
+    "errors_per_face": {
+      "g01-c1@143": 0,
+      "g01-c1@24": 0,
+      "g01-c1@292": 0,
+      "g01-c1r@0": 5,
+      "g01-c2@179": 0,
+      "g01-c2@274": 0,
+      "g01-c2@57": 0,
+      "g01-c2r@0": 0,
+      "g01-c3@170": 0,
+      "g01-c3@217": 0,
+      "g01-c3@95": 0,
+      "g01-c3r@0": 0
+    }
+  }
+}

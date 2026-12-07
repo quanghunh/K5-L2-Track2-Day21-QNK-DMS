@@ -1,0 +1,18 @@
+# QC lượt 2 (after) — nhóm g01. Cùng định nghĩa tầng và mẫu số với qc_input_before.yaml.
+# Nguồn: reports/after (1 flag review, pending đúng guideline), qc/agreement.json (phân xử c1), qc/review_log.csv.
+#
+# A_state_frames   : 1440 frame. Lỗi còn lại đã xác nhận:
+#                    c2 376–399 gaze=road nhưng đồng tử nhìn xuống (24 f, reviewer không đồng ý cách sửa)
+#                    + c1 frame 16 eye open thay vì half (1 f, phát hiện khi phân xử với bản -r2) = 25.
+# A_landmark_points: 600 điểm. 0 lỗi cấu trúc (đủ 12 face, 7 cụm, 50 ID, group, face_uid).
+#                    Vị trí c1 so với bản -r2: 40/150 điểm lệch >5 px do khác quy ước, phân xử giữ bản after -> 0 lỗi.
+#                    Vị trí c2/c3 chưa có người gán thứ hai đối chiếu (ghi ở phần hạn chế).
+# B_events         : 7 event đã xét (cùng tập với lượt before): 3 event đúng giữ lại, 1 partial pending đúng,
+#                    3 event sai đã bỏ (c1 yawn 29 f, c2 phone 11 f và 29 f) -> 0 lỗi.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 25}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 7, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true        # đã đo đồng thuận c1 (agreement.json) và phân xử từng chỗ lệch (review_log ADJ_*)
+review_complete: true
